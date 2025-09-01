@@ -1,0 +1,17 @@
+{
+  "name": "ai-study-mentor-chatbot",
+  "version": "1.0.0",
+  "description": "AI 스터디 멘토 챗봇 MVP - 직장인 자기계발러를 위한 실시간 Q&A 챗봇",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server --port=3000",
+    "build": "echo 'No build step required for MVP'",
+    "deploy": "echo 'Deploy to Vercel/Netlify'"
+  },
+  "keywords": ["ai", "chatbot", "study", "mentor", "openai"],
+  "author": "AI Study Mentor Team",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
